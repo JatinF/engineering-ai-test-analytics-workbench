@@ -8,13 +8,7 @@ The lab organization is `SYN-ORG-RIDGEBENCH`. The primary tenant is `SYN-TENANT-
 
 ![Synthetic firmware investigation](docs/diagrams/investigation-flow.svg)
 
-```mermaid
-flowchart LR
-  logs[Synthetic logs] --> checks[Quality checks]
-  checks --> semantic[Semantic SQL]
-  semantic --> draft[Draft investigation]
-  draft --> review[Engineer review]
-```
+![Firmware test workbench: synthetic lab data through quality checks and the semantic SQL model, the five-step LangGraph investigation agent, and second-engineer review.](docs/diagrams/sketch-architecture.svg)
 
 ## What the measurement decided
 
