@@ -96,6 +96,8 @@ The in-app reliability page is the BI surface that ran. `deploy/grafana/dashboar
 
 npm audit on the web tree reported 6 findings (2 moderate, 2 high, 2 critical) after installing Playwright 1.49.1 for the local browser check. Force-fix was not run.
 
+This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
