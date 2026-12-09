@@ -94,9 +94,19 @@ Docker and kubectl were not on this workstation's PATH. A local image build was 
 
 The in-app reliability page is the BI surface that ran. `deploy/grafana/dashboard.json` was not imported.
 
-npm audit on the web tree reported 6 findings (2 moderate, 2 high, 2 critical) after installing Playwright 1.49.1 for the local browser check. Force-fix was not run.
+npm audit on the web tree reports 0 vulnerabilities after upgrading to Vite 8, Vitest 5 and @vitejs/plugin-react 6. The web job runs on Node 22.
 
 This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
+
+### To reach GO
+
+Each item is a gate this repository has not passed yet. Tick it only with a recorded run.
+
+- [ ] Start the stack with docker compose locally, not only in GitHub Actions.
+- [ ] Run Airflow, Terraform and EKS for one end-to-end deployment.
+- [ ] Import deploy/grafana/dashboard.json into a running Grafana.
+- [ ] Call a hosted model and keep success and citation accuracy at 0.90 or higher.
+- [x] Clear the npm audit findings in the web tree. Vite 8, Vitest 5 and @vitejs/plugin-react 6: `npm audit` reports 0 vulnerabilities.
 
 ## License
 
