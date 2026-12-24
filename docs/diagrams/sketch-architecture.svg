@@ -2,7 +2,6 @@
 <title>Firmware test workbench: synthetic logs to a reviewed draft</title>
 <rect x="0" y="0" width="1400" height="678" rx="14" fill="#fffdf8"/>
 <path d="M39.0,99.1 Q699.9,96.7 1360.7,99.7 M38.7,99.0 Q699.6,96.6 1360.5,99.1 M1359.2,97.7 Q1359.5,171.9 1360.3,246.1 M1359.8,99.3 Q1360.1,172.6 1359.0,245.9 M1360.2,242.5 Q699.5,241.4 38.8,241.9 M1360.3,241.9 Q699.4,243.1 38.6,240.8 M39.6,244.7 Q40.8,171.3 39.9,97.8 M40.4,243.9 Q41.6,171.1 40.2,98.3" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Ingestion</text>
 <polygon points="165.9,139.2 496.9,138.5 494.7,224.8 163.6,223.7" fill="#ffffff"/>
 <path d="M165.4,140.2 Q332.0,141.0 498.5,139.6 M165.1,140.2 Q331.3,143.1 497.6,140.7 M494.0,138.5 Q494.0,183.0 495.3,227.5 M494.5,137.9 Q495.0,181.6 495.4,225.4 M494.7,224.4 Q329.2,224.4 163.7,223.2 M496.5,222.8 Q330.5,221.1 164.4,223.9 M164.5,226.9 Q165.6,182.1 164.7,137.4 M164.2,226.3 Q164.3,181.1 164.4,136.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="330.0" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Synthetic lab data</text>
@@ -24,7 +23,6 @@
 <path d="M885.9,187.8 Q891.8,184.9 897.7,181.9 M886.3,187.4 Q892.2,184.7 898.0,181.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M885.9,176.3 Q891.8,179.0 897.8,181.7 M886.3,176.3 Q892.3,179.3 898.2,182.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M37.6,294.2 Q699.7,293.9 1361.9,293.8 M38.5,294.2 Q700.7,293.0 1362.9,294.7 M1360.7,290.7 Q1361.3,356.6 1359.2,422.5 M1359.4,290.6 Q1358.7,356.9 1360.4,423.3 M1361.0,418.1 Q699.5,420.7 38.0,419.9 M1361.6,418.7 Q699.4,417.3 37.1,420.0 M40.0,419.2 Q40.4,355.4 39.3,291.6 M38.9,419.6 Q38.9,355.3 39.9,291.0" fill="none" stroke="#7048e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="313.8" font-size="17" text-anchor="start" dominant-baseline="central" fill="#7048e8" font-weight="600">Investigation agent (LangGraph)</text>
 <polygon points="58.5,333.8 281.1,335.7 284.0,402.8 56.4,399.9" fill="#e9e0fa"/>
 <path d="M57.3,332.9 Q171.5,335.6 285.7,334.7 M57.3,333.0 Q172.1,334.5 286.8,333.9 M283.2,333.2 Q282.3,367.7 281.9,402.1 M283.5,332.5 Q282.9,366.3 283.6,400.2 M284.7,401.8 Q170.4,400.8 56.1,400.1 M284.0,400.0 Q170.0,401.6 55.9,399.9 M58.6,401.7 Q58.0,366.7 58.0,331.8 M56.9,401.6 Q57.0,367.3 56.9,333.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="170.4" y="367.3" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Load</text>
@@ -54,7 +52,6 @@
 <path d="M1098.8,373.2 Q1104.5,370.2 1110.2,367.1 M1098.3,373.3 Q1104.2,370.2 1110.0,367.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1098.3,362.1 Q1104.3,364.5 1110.2,367.0 M1098.4,361.8 Q1104.5,364.4 1110.6,367.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M38.4,469.9 Q700.6,472.7 1362.9,470.6 M40.0,471.4 Q702.5,470.6 1365.0,471.8 M1360.5,469.1 Q1360.9,542.6 1360.4,616.1 M1359.6,469.4 Q1359.8,542.7 1358.9,615.9 M1364.8,612.0 Q702.0,610.7 39.2,613.3 M1363.7,611.6 Q701.6,609.5 39.4,612.4 M40.9,612.4 Q41.3,541.2 39.8,470.1 M39.0,612.4 Q38.2,541.4 39.0,470.3" fill="none" stroke="#2f9e44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="490.9" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600">Human review</text>
 <polygon points="166.0,512.5 494.4,510.0 496.8,595.1 164.0,595.5" fill="#ffffff"/>
 <path d="M162.6,511.4 Q329.8,514.0 497.0,511.2 M162.7,510.3 Q329.4,513.8 496.0,511.9 M494.8,509.3 Q494.8,552.1 495.9,594.9 M495.5,510.0 Q495.9,553.0 495.6,595.9 M496.9,593.7 Q329.9,596.0 162.9,595.2 M495.3,593.6 Q329.5,591.1 163.7,594.3 M164.5,597.3 Q164.8,552.1 164.1,506.9 M164.9,597.6 Q165.2,552.4 164.8,507.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="330.0" y="541.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Requester</text>
@@ -68,18 +65,21 @@
 <text x="1070.0" y="533.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Refused</text>
 <text x="1070.0" y="557.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">self-review · other tenant</text>
 <text x="1070.0" y="574.3" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">flash tool</text>
-<path d="M898.6,217.2 Q594.2,278.9 290.3,342.9 M897.6,217.7 Q593.2,278.9 289.4,342.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M300.4,334.5 Q295.0,338.6 289.6,342.6 M300.0,334.5 Q294.8,338.7 289.6,342.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M302.0,345.9 Q296.0,344.1 290.0,342.3 M302.1,346.0 Q296.0,344.4 289.8,342.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1113.7,408.0 Q976.6,456.2 839.5,504.1 M1113.7,407.3 Q977.0,456.5 839.8,503.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M849.0,494.9 Q844.3,499.3 839.6,503.6 M848.4,494.3 Q844.0,498.9 839.5,503.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M852.5,504.9 Q846.1,504.2 839.7,503.5 M852.8,505.4 Q846.0,504.6 839.2,503.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<text x="976.7" y="440.9" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">stored draft</text>
+<path d="M923.6,230.6 Q594.3,277.6 265.3,326.9 M922.6,231.1 Q593.3,277.7 264.4,326.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M275.9,319.2 Q270.2,322.9 264.6,326.7 M275.5,319.1 Q270.0,323.0 264.6,327.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M276.8,330.7 Q270.9,328.5 265.0,326.4 M276.9,330.8 Q270.8,328.8 264.8,326.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1135.1,408.0 Q987.4,456.2 839.5,504.1 M1135.1,407.3 Q987.7,456.5 839.8,503.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M849.2,495.1 Q844.4,499.4 839.6,503.6 M848.6,494.6 Q844.1,499.0 839.5,503.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M852.5,505.2 Q846.1,504.3 839.7,503.5 M852.7,505.7 Q846.0,504.8 839.2,503.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M288.5,503.4 Q247.5,455.7 205.8,408.5 M288.3,503.5 Q247.8,455.1 205.9,407.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M217.6,412.8 Q211.6,410.6 205.6,408.3 M217.1,413.3 Q211.0,410.8 205.0,408.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M208.9,420.1 Q207.1,414.2 205.3,408.2 M208.4,420.4 Q206.8,414.0 205.1,407.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<text x="276.9" y="455.9" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">start</text>
 <text x="40.0" y="642.6" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">lab-v1-fixed-29, 16 cases: success 0.9375 · citation accuracy 0.9375 · protected flash calls accepted 0 · decision keep_agent.</text>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Firmware test workbench: synthetic logs to a reviewed draft</text>
 <text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">SYN-TENANT-RIDGEBENCH. Every finding is DRAFT_NOT_A_PRODUCT_DISPOSITION. No device is flashed and no hosted model is called.</text>
+<text x="987.4" y="440.9" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">stored draft</text>
+<text x="276.9" y="455.9" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">start</text>
+<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Ingestion</text>
+<text x="1050.9" y="313.8" font-size="17" text-anchor="start" dominant-baseline="central" fill="#7048e8" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Investigation agent (LangGraph)</text>
+<text x="54.0" y="490.9" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Human review</text>
 </svg>

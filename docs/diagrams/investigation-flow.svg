@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img">
+  <title>Synthetic firmware investigation from logs to engineer review</title>
   <rect width="1100" height="560" fill="#f4f7fb"/>
   <rect x="0" y="0" width="1100" height="64" fill="#101820"/>
   <text x="32" y="40" fill="#f4f7fb" font-family="Segoe UI, sans-serif" font-size="22">Synthetic firmware investigation</text>
